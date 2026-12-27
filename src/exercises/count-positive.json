@@ -1,0 +1,25 @@
+{
+  "id": "list-01",
+  "title": "Count Positive Numbers",
+  "module": "Lists",
+  "description": "Fix count_positive(numbers) so it returns how many numbers are strictly greater than zero.",
+  "functionName": "count_positive",
+  "starterCode": "def count_positive(numbers):\n    return sum(1 for number in numbers if number >= 0)",
+  "tests": [
+    {
+      "input": [0, 2, -1],
+      "expected": 1,
+      "hint": "Check whether your condition treats zero as positive."
+    },
+    {
+      "input": [1, 2, 3],
+      "expected": 3,
+      "hint": "Make sure every positive number contributes one to the count."
+    },
+    {
+      "input": [-1, -2, 0],
+      "expected": 0,
+      "hint": "Check what you return when the list contains no positive numbers."
+    }
+  ]
+}
